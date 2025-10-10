@@ -11,10 +11,10 @@ const App = () => {
       }
   return (
     <div>
-     {islogged?<p>Logged In. Now you can enter Playground</p>:<p>You are not authenticated. Please login first</p>} 
+    
       <Router>
          <Routes>
-        <Route path="/" element={<Home/>}/>
+        <Route path="/" element={<Home islogged={islogged}/>}/>
         <Route path="/login" element={<Login handleClick={handleClick}/>}/>
         <Route path="/playground" element={<Playground islogged={islogged}/>}/>
         </Routes>
